@@ -1,0 +1,7 @@
+1. cd combined\backend
+2. npx next dev -p 3000
+
+3. cd combined\frontend
+4. npx vite --port 5173
+
+5. Open http://localhost:5173 in browser
